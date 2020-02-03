@@ -1,0 +1,14 @@
+- **public** - Contains HTML and manifest.json. Use only when: https://create-react-app.dev/docs/using-the-public-folder/#when-to-use-the-public-folder
+  - **data** - articles content. It's required to keep this in public when you want to fetch data
+  - **icons** - icons for PWA 
+- **src** - main directory which contains all source code.
+  - **components** - React components; each component should be in separate file 
+    - **ExampleComponent** - include js and scss file for single component
+  - **data** - Include all content for webpage in json
+  - **history** - createBrowserHistory
+  - **hooks** - Place for custom hooks
+  - **img** - Contain logo.svg converted to js and scss for that logo and other png's
+  - **pages** - single page 
+    - **ExamplePage** - include js and scss file for single page
+  - **routers** - React Router, contain routes for whole app
+  - **styles** - base scss styles and global variables
