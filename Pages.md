@@ -1,4 +1,4 @@
-* **[About us](/Smogers/app/wiki/pages/about-us)**
+* **[About us](/Smogers/app/wiki/about-us)**
 * **[Article](/Smogers/app/wiki/pages/article)**
 * **[Campaign](/Smogers/app/wiki/pages/campaign)**
 * **[Contact](/Smogers/app/wiki/pages/contact)**
