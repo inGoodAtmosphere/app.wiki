@@ -1,6 +1,6 @@
 Branch master is designed for stable version. Use only when you have tested and confirmed version. \
 Develop is a branch which contain developer version. There are the latest features. \
-Branch deploy is a branch contains deployed version of app. Temporary is a version which is deployed on gh-pages \
+Branch deploy is a branch contains deployed version of app. Temporary is a version which is deployed on gh-pages.
 
 ***
 
