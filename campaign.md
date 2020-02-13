@@ -1,0 +1,3 @@
+- Use state for entered text filters on live 
+- Tag array display as buttons below input 
+- filteredArticles filter data from thumbnail (header or tags) matching to textFilter
